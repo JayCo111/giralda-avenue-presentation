@@ -1,0 +1,118 @@
+═══════════════════════════════════════════════════════════════════
+  QUICK DEPLOYMENT COMPARISON
+  Which Platform Should You Use?
+═══════════════════════════════════════════════════════════════════
+
+🏆 RECOMMENDATION: VERCEL
+═══════════════════════════════════════════════════════════════════
+
+For your investor presentation, VERCEL is the better choice because:
+
+✓ Faster deployment (30 seconds vs 2 minutes)
+✓ Better performance/global CDN
+✓ Cleaner, more professional URLs
+✓ Built-in analytics (see who's viewing)
+✓ Password protection option (control access)
+✓ Easier updates
+✓ Better for business/commercial use
+
+═══════════════════════════════════════════════════════════════════
+
+📊 SIDE-BY-SIDE COMPARISON
+═══════════════════════════════════════════════════════════════════
+
+FEATURE                 | VERCEL                | GITHUB PAGES
+────────────────────────────────────────────────────────────────────
+Deployment Time         | 30 seconds            | 1-2 minutes
+Setup Difficulty        | Easiest (drag-drop)   | Easy (upload)
+URL Example             | giralda.vercel.app    | user.github.io/giralda
+Custom Domain           | Yes (free)            | Yes (free)
+HTTPS/SSL               | Automatic             | Automatic
+Analytics               | Yes (built-in)        | No (need external)
+Password Protection     | Yes                   | No
+Speed/Performance       | Fastest (global CDN)  | Fast
+Update Method           | Redeploy/Git          | Git push
+Bandwidth Limit         | 100GB/month           | Unlimited
+───────────────────────────────────────────────────────────────────
+
+═══════════════════════════════════════════════════════════════════
+
+💼 FOR YOUR USE CASE
+═══════════════════════════════════════════════════════════════════
+
+You're presenting to sophisticated investors who expect:
+✓ Fast loading times → Vercel wins
+✓ Professional presentation → Vercel wins  
+✓ Track engagement → Vercel wins (analytics)
+✓ Control access → Vercel wins (password option)
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 DEPLOYMENT STEPS (VERCEL)
+═══════════════════════════════════════════════════════════════════
+
+1. Go to: https://vercel.com
+2. Login to your account
+3. Click "Add New..." → "Project"
+4. Click "Deploy without Git"
+5. Drag the giralda-presentation folder
+6. Click "Deploy"
+7. Wait 30 seconds
+8. DONE! Your site is live!
+
+See VERCEL_DEPLOYMENT_GUIDE.txt for detailed instructions.
+
+═══════════════════════════════════════════════════════════════════
+
+🔄 DEPLOYMENT STEPS (GITHUB PAGES)
+═══════════════════════════════════════════════════════════════════
+
+1. Go to: https://github.com
+2. Create new repository: giralda-avenue-presentation
+3. Upload all files from giralda-presentation folder
+4. Go to Settings → Pages
+5. Enable Pages (select main branch)
+6. Wait 1-2 minutes
+7. DONE! Your site is live!
+
+See GITHUB_PAGES_GUIDE.txt for detailed instructions.
+
+═══════════════════════════════════════════════════════════════════
+
+💡 CAN YOU USE BOTH?
+═══════════════════════════════════════════════════════════════════
+
+YES! You can deploy to both platforms:
+
+- Use VERCEL for primary investor link (faster, analytics)
+- Use GITHUB PAGES as backup (free unlimited bandwidth)
+- Keep GitHub as version control/backup
+
+Best of both worlds!
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 FINAL RECOMMENDATION
+═══════════════════════════════════════════════════════════════════
+
+START WITH: Vercel (30 seconds to deploy)
+WHY: Fastest, easiest, most professional
+LATER: Add GitHub Pages as backup if needed
+
+Vercel gives you everything you need:
+- Professional investor experience
+- Track engagement with analytics
+- Option to password-protect
+- Easy to share clean URL
+
+═══════════════════════════════════════════════════════════════════
+
+📞 PROPERTY CONTACT
+═══════════════════════════════════════════════════════════════════
+
+Manuel F. Flores
+Coldwell Banker Realty
+Direct: (305) 283-9840
+Email: manuel.flores@cbrealty.com
+
+═══════════════════════════════════════════════════════════════════

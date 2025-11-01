@@ -1,0 +1,444 @@
+═══════════════════════════════════════════════════════════════════
+  VERCEL DEPLOYMENT GUIDE
+  141 & 143 Giralda Avenue Investment Presentation
+═══════════════════════════════════════════════════════════════════
+
+📋 PREREQUISITES:
+- Vercel account (you already have this ✓)
+- The giralda-presentation folder (extract from giralda-presentation.zip)
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 METHOD 1: DRAG & DROP (FASTEST - 2 MINUTES)
+═══════════════════════════════════════════════════════════════════
+
+STEP 1: GO TO VERCEL DASHBOARD
+────────────────────────────────────────────────────────────────────
+1. Go to: https://vercel.com
+2. Click "Login" (top right)
+3. Log in to your account
+4. You'll see your dashboard
+
+STEP 2: DEPLOY VIA DRAG & DROP
+────────────────────────────────────────────────────────────────────
+1. Look for the "Add New..." button (top right)
+2. Click "Add New..." → "Project"
+
+3. You'll see three tabs at top:
+   - Import Git Repository
+   - Clone Template  
+   - Deploy without Git → Click this one!
+
+4. You'll see a drag & drop area that says:
+   "Drop your project folder here"
+
+5. On your computer:
+   - Open the extracted giralda-presentation folder
+   - Drag the ENTIRE folder onto the Vercel page
+   
+   OR
+   
+   - Click "Browse" and select the giralda-presentation folder
+
+6. Vercel will automatically:
+   - Upload all files
+   - Detect it's a static HTML site
+   - Configure build settings (nothing needed)
+
+7. Click "Deploy" button
+
+8. Wait 30-60 seconds while it deploys
+   You'll see a progress animation
+
+9. Success! You'll see:
+   - Confetti animation 🎉
+   - "Congratulations!" message
+   - Your live URL
+
+STEP 3: ACCESS YOUR LIVE SITE
+────────────────────────────────────────────────────────────────────
+Your site is live at a URL like:
+https://giralda-presentation-[random-string].vercel.app
+
+Example: https://giralda-presentation-a8f9k2j1.vercel.app
+
+Click "Visit" to open your site!
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 METHOD 2: DEPLOY FROM GITHUB (MORE CONTROL)
+═══════════════════════════════════════════════════════════════════
+
+This method connects your GitHub repository to Vercel for automatic deployments.
+
+STEP 1: PUSH TO GITHUB FIRST
+────────────────────────────────────────────────────────────────────
+Follow the GitHub Pages guide to create a repository and upload your files.
+(You don't need to enable GitHub Pages - just create the repo)
+
+STEP 2: IMPORT TO VERCEL
+────────────────────────────────────────────────────────────────────
+1. In Vercel dashboard, click "Add New..." → "Project"
+
+2. Under "Import Git Repository":
+   - You'll see a list of your GitHub repositories
+   - If you don't see it, click "Adjust GitHub App Permissions"
+   - Grant Vercel access to your repository
+
+3. Find "giralda-avenue-presentation" in the list
+4. Click "Import"
+
+5. Configure Project:
+   Project Name: giralda-avenue-presentation (or customize)
+   Framework Preset: Other (will auto-detect)
+   Root Directory: ./ (leave as default)
+   Build Command: (leave empty - no build needed)
+   Output Directory: (leave empty)
+
+6. Click "Deploy"
+
+7. Wait 30-60 seconds
+
+8. Success! Your site is live!
+
+STEP 3: BENEFITS OF THIS METHOD
+────────────────────────────────────────────────────────────────────
+✓ Every time you push to GitHub, Vercel auto-deploys
+✓ Preview deployments for branches
+✓ Rollback to previous versions
+✓ Better for teams/collaboration
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 METHOD 3: VERCEL CLI (FOR DEVELOPERS)
+═══════════════════════════════════════════════════════════════════
+
+If you're comfortable with command line:
+
+STEP 1: Install Vercel CLI
+────────────────────────────────────────────────────────────────────
+Open Terminal/Command Prompt:
+
+npm install -g vercel
+
+STEP 2: Deploy
+────────────────────────────────────────────────────────────────────
+cd /path/to/giralda-presentation
+vercel
+
+Follow the prompts:
+- Set up and deploy? Yes
+- Which scope? (select your account)
+- Link to existing project? No
+- Project name? giralda-avenue-presentation
+- In which directory? ./ (press Enter)
+- Want to override settings? No
+
+Your site will deploy and you'll get the URL immediately!
+
+STEP 3: Future Deployments
+────────────────────────────────────────────────────────────────────
+To update your site:
+vercel --prod
+
+═══════════════════════════════════════════════════════════════════
+
+🎨 CUSTOMIZE YOUR DOMAIN
+═══════════════════════════════════════════════════════════════════
+
+STEP 1: ACCESS DOMAIN SETTINGS
+────────────────────────────────────────────────────────────────────
+1. In Vercel dashboard, click on your project
+2. Click "Settings" tab (top menu)
+3. Click "Domains" in left sidebar
+
+STEP 2: ADD CUSTOM DOMAIN
+────────────────────────────────────────────────────────────────────
+1. Enter your domain: giraldainvestment.com
+2. Click "Add"
+
+3. Vercel will show you DNS records to add:
+
+   For apex domain (giraldainvestment.com):
+   Type: A
+   Name: @
+   Value: 76.76.21.21
+
+   For www subdomain (www.giraldainvestment.com):
+   Type: CNAME
+   Name: www
+   Value: cname.vercel-dns.com
+
+4. Add these records in your domain registrar (GoDaddy, Namecheap, etc.)
+
+5. Return to Vercel - it will automatically verify
+   (Can take up to 48 hours for DNS propagation)
+
+6. Once verified, Vercel automatically provisions SSL certificate
+
+7. Your site is now at: https://giraldainvestment.com ✓
+
+STEP 3: SET PRIMARY DOMAIN
+────────────────────────────────────────────────────────────────────
+If you have multiple domains:
+1. Click the three dots (...) next to your preferred domain
+2. Select "Set as Primary"
+
+═══════════════════════════════════════════════════════════════════
+
+🔄 HOW TO UPDATE YOUR SITE
+═══════════════════════════════════════════════════════════════════
+
+METHOD A: Re-deploy via Drag & Drop
+1. Make changes to your files locally
+2. Go to Vercel dashboard → Your project
+3. Click "Deployments" tab
+4. Click "..." → "Redeploy"
+OR drag the updated folder again (creates new deployment)
+
+METHOD B: If connected to GitHub
+1. Update files in your GitHub repository
+2. Commit and push changes
+3. Vercel automatically deploys (1-2 minutes)
+4. Done!
+
+METHOD C: Via CLI
+1. Make changes locally
+2. Run: vercel --prod
+3. Site updates immediately
+
+═══════════════════════════════════════════════════════════════════
+
+⚡ ADVANCED VERCEL FEATURES
+═══════════════════════════════════════════════════════════════════
+
+PASSWORD PROTECTION (Great for exclusive investor access!)
+────────────────────────────────────────────────────────────────────
+1. Go to Project Settings → General
+2. Scroll to "Password Protection"
+3. Toggle on
+4. Set password: e.g., "GiraldaInvest2025"
+5. Save
+6. Now investors need password to view (share password separately)
+
+ANALYTICS
+────────────────────────────────────────────────────────────────────
+1. Go to Project → Analytics tab
+2. See visitor statistics:
+   - Page views
+   - Unique visitors
+   - Top pages
+   - Devices used
+   - Geographic locations
+
+PREVIEW DEPLOYMENTS
+────────────────────────────────────────────────────────────────────
+Every deployment creates a unique URL
+Perfect for:
+- Testing changes before going live
+- Showing different versions to clients
+- A/B testing
+
+ENVIRONMENT VARIABLES
+────────────────────────────────────────────────────────────────────
+If you need to add custom configs:
+Settings → Environment Variables
+
+CUSTOM HEADERS
+────────────────────────────────────────────────────────────────────
+Add security headers, caching rules, etc.
+Create vercel.json file in your project
+
+═══════════════════════════════════════════════════════════════════
+
+📊 PERFORMANCE FEATURES
+═══════════════════════════════════════════════════════════════════
+
+Vercel automatically provides:
+✓ Global CDN (Content Delivery Network)
+✓ Automatic image optimization
+✓ Compression (Gzip/Brotli)
+✓ HTTP/2 and HTTP/3 support
+✓ Smart caching
+✓ DDoS protection
+✓ Free SSL certificate
+✓ 100/100 Lighthouse scores
+
+Your site will load FAST from anywhere in the world!
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️ TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+PROBLEM: 404 - Page not found
+SOLUTION:
+- Ensure index.html is in root of uploaded folder
+- Check that folder structure is correct
+- Try redeploying
+
+PROBLEM: Images not loading
+SOLUTION:
+- Verify images folder uploaded correctly
+- Check browser console for errors (F12)
+- Ensure image paths use ./images/ format
+- Redeploy to refresh cache
+
+PROBLEM: Deployment failed
+SOLUTION:
+- Check build logs in Vercel dashboard
+- Ensure no special characters in file names
+- Verify all files are under 100MB total
+
+PROBLEM: Custom domain not working
+SOLUTION:
+- DNS changes can take up to 48 hours
+- Verify DNS records in your domain registrar
+- Use DNS checker: https://dnschecker.org
+- Remove and re-add domain in Vercel
+
+═══════════════════════════════════════════════════════════════════
+
+✅ BENEFITS OF VERCEL
+═══════════════════════════════════════════════════════════════════
+
+✓ Fastest deployment platform (30 seconds!)
+✓ Global CDN - loads fast worldwide
+✓ Automatic HTTPS/SSL
+✓ Zero configuration needed
+✓ Automatic Git integration
+✓ Preview deployments
+✓ Built-in analytics
+✓ Password protection
+✓ Unlimited bandwidth (Hobby plan)
+✓ 100GB bandwidth/month (more than enough)
+✓ 99.99% uptime SLA
+✓ Easy rollback to previous versions
+✓ Professional infrastructure
+
+═══════════════════════════════════════════════════════════════════
+
+💰 PRICING (YOUR SITE IS FREE!)
+═══════════════════════════════════════════════════════════════════
+
+Hobby Plan (FREE):
+- Unlimited projects
+- 100GB bandwidth/month
+- 100 deployments/day
+- HTTPS included
+- More than enough for your needs!
+
+Pro Plan ($20/month):
+- Only needed for:
+  - Password-protected sites (commercial use)
+  - Advanced analytics
+  - Priority support
+  - Team collaboration
+
+Your investor presentation fits perfectly in the FREE tier!
+
+═══════════════════════════════════════════════════════════════════
+
+📈 COMPARING VERCEL VS GITHUB PAGES
+═══════════════════════════════════════════════════════════════════
+
+VERCEL:
+✓ Faster deployment (30 sec vs 2 min)
+✓ Better performance/CDN
+✓ Built-in analytics
+✓ Password protection
+✓ Better preview URLs
+✓ More professional URLs
+✓ Easier to update
+
+GITHUB PAGES:
+✓ Better for open source
+✓ Simpler for beginners
+✓ Version control built-in
+✓ Familiar if you use GitHub
+✓ No account limits
+
+RECOMMENDATION: Use Vercel for this project
+- Professional presentation deserves professional hosting
+- Faster performance for investor experience
+- Password protection option is valuable
+- Analytics help you track interest
+
+═══════════════════════════════════════════════════════════════════
+
+📱 MOBILE OPTIMIZATION
+═══════════════════════════════════════════════════════════════════
+
+Your site automatically works on:
+- Desktop computers
+- Tablets (iPad, etc.)
+- Mobile phones (iPhone, Android)
+- All modern browsers
+
+Vercel ensures optimal performance on all devices!
+
+═══════════════════════════════════════════════════════════════════
+
+🔒 SECURITY
+═══════════════════════════════════════════════════════════════════
+
+Vercel provides:
+✓ Automatic SSL/TLS certificates
+✓ DDoS protection
+✓ Firewall
+✓ Security headers
+✓ Regular security updates
+✓ Compliance: SOC 2, GDPR
+
+Your presentation is secure and professional!
+
+═══════════════════════════════════════════════════════════════════
+
+📞 SUPPORT & RESOURCES
+═══════════════════════════════════════════════════════════════════
+
+Vercel Documentation:
+https://vercel.com/docs
+
+Vercel Support:
+- Twitter: @vercel
+- Discord: https://vercel.com/discord
+- Email: support@vercel.com
+
+Video Tutorials:
+- YouTube: Search "Vercel deployment tutorial"
+- Vercel's own channel: https://youtube.com/@vercel
+
+═══════════════════════════════════════════════════════════════════
+
+🎉 CONGRATULATIONS!
+═══════════════════════════════════════════════════════════════════
+
+Your Giralda Avenue presentation is now live on Vercel!
+
+Benefits you're getting:
+- Lightning-fast loading worldwide
+- Professional URL
+- Secure HTTPS
+- 99.99% uptime
+- Easy updates
+- Analytics (if enabled)
+
+Share your URL with investors immediately!
+
+═══════════════════════════════════════════════════════════════════
+
+💡 QUICK START SUMMARY
+═══════════════════════════════════════════════════════════════════
+
+1. Go to vercel.com → Login
+2. Click "Add New..." → "Project"  
+3. Choose "Deploy without Git"
+4. Drag giralda-presentation folder
+5. Click "Deploy"
+6. Wait 30 seconds
+7. Site is LIVE! 🎉
+
+That's it! Simplest deployment ever.
+
+═══════════════════════════════════════════════════════════════════

@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>141 & 143 Giralda Avenue - Investment Opportunity | Coldwell Banker Realty</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #0A2240;        /* Coldwell Banker Navy */
+            --color-secondary: #004D9F;      /* Coldwell Banker Blue */
+            --color-accent: #FFFFFF;         /* White accent */
+            --color-surface: #F5F5F5;        /* Light gray background */
+            --color-surface-dark: #E0E0E0;   /* Medium gray */
+            --color-text-primary: #0A2240;   /* Dark text */
+            --color-text-light: #FFFFFF;     /* Light text */
+            --color-text-muted: #5A6C7D;     /* Muted text */
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--color-text-primary);
+            background: var(--color-surface);
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--color-primary);
+            padding: 1rem 2rem;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .cb-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .logo-cb {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: white;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-cb-blue {
+            color: #FFFFFF;
+        }
+
+        .logo-tagline {
+            font-size: 0.7rem;
+            color: white;
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+
+        .nav-title {
+            color: #FFFFFF;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #FFFFFF;
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0A2240 0%, #004D9F 100%);
+            color: var(--color-text-light);
+            padding: 120px 2rem 80px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: #FFFFFF;
+            line-height: 1.2;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1.5rem 2.5rem;
+            border-radius: 8px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background: white;
+        }
+
+        .section-dark {
+            background: var(--color-primary);
+            color: var(--color-text-light);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: var(--color-primary);
+        }
+
+        .section-dark .section-title {
+            color: var(--color-secondary);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--color-text-muted);
+            margin-bottom: 3rem;
+        }
+
+        .section-dark .section-subtitle {
+            color: var(--color-surface);
+        }
+
+        /* Gold Bar Accent */
+        .gold-bar {
+            width: 100px;
+            height: 4px;
+            background: var(--color-secondary);
+            margin-bottom: 2rem;
+        }
+
+        /* Two Column Layout */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        /* Bullet List */
+        .bullet-list {
+            list-style: none;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .bullet-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--color-secondary);
+            font-size: 1.5rem;
+        }
+
+        /* News Grid */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 2rem;
+        }
+
+        .news-card {
+            background: white;
+            padding: 1.5rem;
+            border-left: 4px solid var(--color-secondary);
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .news-headline {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--color-primary);
+            line-height: 1.4;
+        }
+
+        .news-source {
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+
+        /* Developer Cards */
+        .dev-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .dev-card {
+            background: white;
+            padding: 2rem;
+            border-top: 4px solid var(--color-secondary);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .dev-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--color-primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .dev-details {
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        /* Property Specs */
+        .property-specs {
+            background: var(--color-primary);
+            padding: 3rem;
+            border-radius: 12px;
+            color: var(--color-text-light);
+        }
+
+        .property-address {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--color-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .spec-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .spec-item {
+            border-left: 3px solid var(--color-secondary);
+            padding-left: 1rem;
+        }
+
+        .spec-label {
+            font-size: 0.8rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: var(--color-surface-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .spec-value {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        /* Investment Pillars */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .pillar-card {
+            background: white;
+            padding: 2.5rem;
+            border-top: 4px solid var(--color-secondary);
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .pillar-icon {
+            font-size: 3rem;
+            color: var(--color-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .pillar-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .pillar-text {
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        /* Chart Container */
+        .chart-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-top: 2rem;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            height: 400px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #0A2240 0%, #004D9F 100%);
+            color: var(--color-text-light);
+            padding: 100px 2rem;
+            text-align: center;
+        }
+
+        .cta-headline {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #FFFFFF;
+            margin-bottom: 2rem;
+        }
+
+        .cta-message {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-urgency {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .contact-box {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            max-width: 700px;
+            margin: 0 auto;
+            border-top: 4px solid var(--color-secondary);
+        }
+
+        .contact-logo {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .contact-logo svg {
+            height: 60px;
+            width: auto;
+        }
+
+        .contact-name {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-title {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-details {
+            font-size: 1.1rem;
+            color: var(--color-primary);
+            line-height: 2;
+        }
+
+        .contact-details strong {
+            display: block;
+            margin-top: 1rem;
+            color: var(--color-secondary);
+        }
+
+        /* Sources */
+        .sources-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .source-list {
+            list-style: none;
+        }
+
+        .source-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--color-text-muted);
+        }
+
+        .source-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--color-secondary);
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--color-primary);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-logo {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-logo svg {
+            height: 50px;
+            width: auto;
+        }
+
+        .footer-text {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-disclaimer {
+            font-size: 0.75rem;
+            opacity: 0.6;
+            margin-top: 2rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sources-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-headline {
+                font-size: 2.5rem;
+            }
+
+            .cb-logo {
+                height: 35px;
+            }
+
+            .nav-title {
+                font-size: 0.9rem;
+            }
+
+            .nav-logo {
+                gap: 0.5rem;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Image Placeholder */
+        .img-placeholder {
+            background: linear-gradient(135deg, #e5e7e9 0%, #d5d7d9 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+            color: var(--color-text-muted);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <svg class="cb-logo" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+                    <!-- CB Logo Mark -->
+                    <rect x="0" y="0" width="50" height="50" fill="#004D9F"/>
+                    <text x="25" y="35" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="white" text-anchor="middle">CB</text>
+                    <!-- Coldwell Banker Text -->
+                    <text x="60" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">COLDWELL BANKER</text>
+                    <text x="60" y="42" font-family="Arial, sans-serif" font-size="8" fill="white" letter-spacing="2">REALTY</text>
+                </svg>
+                <div style="border-left: 2px solid rgba(255,255,255,0.3); height: 40px; margin: 0 0.5rem;"></div>
+                <div class="nav-title">141 & 143 Giralda Avenue</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#opportunity">Opportunity</a></li>
+                <li><a href="#market">Market Data</a></li>
+                <li><a href="#property">Property</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>THE LAST AVAILABLE<br>GIRALDA AVENUE PROPERTY</h1>
+        <h2>141 & 143 Giralda Avenue | Heart of Downtown Coral Gables</h2>
+        
+        <div class="hero-stats">
+            <div class="stat-card">
+                <div class="stat-value">$4.0M</div>
+                <div class="stat-label">Asking Price</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">3.09%</div>
+                <div class="stat-label">Current Cap Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">100%</div>
+                <div class="stat-label">Occupied | 2 Tenants</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">$123K</div>
+                <div class="stat-label">Annual NOI</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Now Section -->
+    <section id="opportunity" class="section section-alt">
+        <div class="container">
+            <div class="two-col">
+                <div>
+                    <div class="gold-bar"></div>
+                    <h2 class="section-title">Why This Moment Defines Your Portfolio's Future</h2>
+                    <ul class="bullet-list">
+                        <li>Below-market 3.09% cap rate with immediate value-add: Three Fold Café lease expires Nov 2025, creating instant repositioning opportunity</li>
+                        <li>Coral Gables Square: 1,050 units + 50K SF retail delivering within 18 months, directly adjacent to Miracle Mile</li>
+                        <li>Current tenant paying $3.10/SF vs. $5.00-6.00/SF market rents = $66K+ annual NOI upside on 2,900 SF</li>
+                        <li>Market cap rate compression: Miami retail averaging 5.4%, trending toward sub-4% for premium Coral Gables locations</li>
+                        <li>Zero comparable Giralda Avenue inventory expected for 5+ years as institutional buyers consolidate holdings</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="./images/Three_Fold_6.png" alt="Giralda Plaza Aerial View" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <div style="background: var(--color-primary); color: white; padding: 1.5rem; border-radius: 8px; margin-top: 1rem;">
+                        <div style="font-weight: bold; margin-bottom: 0.5rem; color: var(--color-secondary);">📍 Strategic Location</div>
+                        <div style="font-size: 0.95rem; line-height: 1.6;">
+                            • 141 & 143 Giralda Avenue<br>
+                            • Giralda Plaza frontage with palm trees<br>
+                            • Adjacent to 1,050-unit Coral Gables Square development<br>
+                            • 50 feet from Miracle Mile intersection<br>
+                            • Surrounded by $500M+ in active development
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Media Highlights -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">News & Media Validation</h2>
+            <p class="section-subtitle">Institutional-Grade Sources Confirm Unprecedented Development Momentum</p>
+            
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-headline">"Coral Gables Square: 1,050 Units + 50K SF Retail Approved for 8-Acre Sears Site"</div>
+                    <div class="news-source">Coral Gables Gazette, May 2025</div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-headline">"18 Development Projects Under City Review – Institutional Expansions, Mixed-Use, High-Rises"</div>
+                    <div class="news-source">Coral Gables Gazette, May 2025</div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-headline">"South Florida Commercial Real Estate Sales Rose 36% to $12.5 Billion in 2024"</div>
+                    <div class="news-source">Miami Realtors, February 2025</div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-headline">"Miami Retail Vacancy Hits 10-Year Low at 2.7% – 270 BPS Below National Average"</div>
+                    <div class="news-source">Cushman & Wakefield Q2 2025</div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-headline">"MG Developer Breaks Ground on The George – Final Biltmore Square Project at $90M Sellout"</div>
+                    <div class="news-source">Florida YIMBY, October 2025</div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-headline">"$21M Miracle Mile Streetscape Complete – Cooper Robertson Design Sets New Standard"</div>
+                    <div class="news-source">Coral Gables Museum, June 2025</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Profiles -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Institutional Developer Profiles</h2>
+            <p class="section-subtitle">Proven Track Records Validate Market Confidence</p>
+            
+            <div class="dev-grid">
+                <div class="dev-card">
+                    <div class="dev-name">MG Developer</div>
+                    <div class="dev-details">Most active Coral Gables developer: 2,700+ units, $1.8B portfolio. The Village record: $1,675/SF. The George: $90M projected sellout.</div>
+                </div>
+                
+                <div class="dev-card">
+                    <div class="dev-name">Constellation / Boschetti Group</div>
+                    <div class="dev-details">Wellness luxury specialists. Cora (13-story, 74-unit), Ella Miami Beach (10-story, 95-unit). Institutional backing.</div>
+                </div>
+                
+                <div class="dev-card">
+                    <div class="dev-name">Behar Font Partners</div>
+                    <div class="dev-details">Coral Gables Square architects: 1,050 units + 50K SF retail on 8-acre site. Transit-oriented mixed-use design.</div>
+                </div>
+                
+                <div class="dev-card">
+                    <div class="dev-name">Cooper Robertson</div>
+                    <div class="dev-details">$21M Miracle Mile streetscape. Portfolio: Whitney Museum, UM Master Plan, Museum Park Miami, NYC Resiliency.</div>
+                </div>
+                
+                <div class="dev-card">
+                    <div class="dev-name">De La Guardia Victoria</div>
+                    <div class="dev-details">Mediterranean Revival specialists. The Village, The George (13 luxury townhomes), Biltmore Square series.</div>
+                </div>
+                
+                <div class="dev-card">
+                    <div class="dev-name">University of Miami</div>
+                    <div class="dev-details">150K SF football facility + 15K SF dining. Multiple institutional expansions. Long-term submarket anchor.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subject Property -->
+    <section id="property" class="section">
+        <div class="container">
+            <div class="two-col">
+                <div class="property-specs">
+                    <div class="property-address">141 & 143 Giralda Avenue<br>Coral Gables, FL 33134</div>
+                    
+                    <div class="spec-grid">
+                        <div class="spec-item">
+                            <div class="spec-label">ASKING PRICE</div>
+                            <div class="spec-value">$4,000,000 ($919.54/SF)</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">BUILDING SIZE</div>
+                            <div class="spec-value">4,350 SF total across two commercial units</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">TENANTS</div>
+                            <div class="spec-value">Ikura LLC dba Kae Sushi (1,450 SF) | Three Fold Café (2,900 SF)</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">OCCUPANCY & INCOME</div>
+                            <div class="spec-value">100% Occupied | $207,208 Annual Gross Income | $17,267/month</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">NET OPERATING INCOME</div>
+                            <div class="spec-value">$123,495 annually after expenses ($83,713/year)</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">CAP RATE</div>
+                            <div class="spec-value">3.09% current | Market compression trend: 5.9% → 5.4% → sub-4% for premium Coral Gables retail</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">LEASE STATUS</div>
+                            <div class="spec-value">Kae Sushi: Expires 10/31/2026 (4 OR - 1 yr each, next increase Nov 2025 - 4%)<br>Three Fold: Expires 11/30/2025 (LEASE END)</div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <div class="spec-label">ZONING & LOCATION</div>
+                            <div class="spec-value">Mixed-Use Commercial, Giralda Avenue frontage, Walk Score 95+</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <img src="./images/Three_Fold_3.jpg" alt="141 & 143 Giralda Avenue Property" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <div style="margin-top: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <img src="./images/KAE_1.jpg" alt="KAE Sushi at 143 Giralda" style="width: 100%; height: auto; object-fit: contain; max-height: 250px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <img src="./images/Three_Fold_4.jpg" alt="Three Fold at 141 Giralda" style="width: 100%; height: auto; object-fit: contain; max-height: 250px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    </div>
+                    <div style="text-align: center; margin-top: 1rem; color: var(--color-text-muted); font-size: 0.9rem;">
+                        <em>141 & 143 Giralda Avenue - Prime Giralda Plaza frontage with Mediterranean architecture</em>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Photo Gallery -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Property & Tenant Showcase</h2>
+            <p class="section-subtitle" style="text-align: center;">Prime Giralda Plaza Location with Upscale Tenant Mix</p>
+            
+            <!-- Three Fold Café Gallery -->
+            <div style="margin-bottom: 4rem;">
+                <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 3px solid var(--color-secondary);">
+                    Three Fold Café (2,900 SF) - Lease Expires Nov 30, 2025
+                </h3>
+                <p style="color: var(--color-text-muted); margin-bottom: 2rem; font-size: 1.05rem;">
+                    Modern upscale café featuring specialty coffee, outdoor Giralda Plaza seating, and contemporary Mediterranean design. 
+                    High foot traffic location with excellent visibility. <strong style="color: var(--color-secondary);">Repositioning opportunity at market rents.</strong>
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                    <img src="./images/Three_Fold_2.jpg" alt="Three Fold Café Outdoor Seating" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/Three_Fold_4.jpg" alt="Three Fold Café Exterior" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/Three_Fold_1.jpg" alt="Three Fold Café Interior" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                    <img src="./images/Three_Fold_3.jpg" alt="Three Fold Café Counter" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/Three_Fold_1.png" alt="Three Fold Café Bar Area" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/Three_Fold_2.png" alt="Three Fold Café Giralda Plaza" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+            
+            <!-- KAE Sushi Gallery -->
+            <div style="margin-bottom: 4rem; margin-top: 4rem;">
+                <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 3px solid var(--color-secondary);">
+                    Ikura LLC dba KAE Sushi (1,450 SF) - Lease Through Oct 31, 2026
+                </h3>
+                <p style="color: var(--color-text-muted); margin-bottom: 2rem; font-size: 1.05rem;">
+                    Upscale Japanese restaurant featuring modern design, extensive sake collection, and unique living moss wall accents. 
+                    Established concept with loyal customer base. <strong style="color: var(--color-secondary);">4% rent increase scheduled for November 2025. Four 1-year renewal options.</strong>
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                    <img src="./images/KAE_1.jpg" alt="KAE Sushi Exterior Giralda Plaza" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/KAE_5.jpg" alt="KAE Sushi Entrance" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/KAE_3.png" alt="KAE Sushi Interior Dining" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                    <img src="./images/KAE_1.png" alt="KAE Sushi Dining Room" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                    <img src="./images/KAE_2.png" alt="KAE Sushi Bar & Sake Collection" style="width: 100%; height: auto; object-fit: contain; max-height: 400px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                </div>
+                
+                <div style="background: rgba(0, 77, 159, 0.05); border-left: 4px solid var(--color-secondary); padding: 1.5rem; margin-top: 2rem; border-radius: 4px;">
+                    <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 0.8rem; font-size: 1.1rem;">✓ Income Stability Features</div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6;">
+                        <div>
+                            <strong style="color: var(--color-primary);">Current Rent:</strong> $6,462.60/month ($77,551 annually)<br>
+                            <strong style="color: var(--color-primary);">Rate:</strong> $3.57/SF/month
+                        </div>
+                        <div>
+                            <strong style="color: var(--color-primary);">Next Increase:</strong> November 2025 (+4%)<br>
+                            <strong style="color: var(--color-primary);">New Rent:</strong> $6,721.10/month ($80,653 annually)
+                        </div>
+                        <div>
+                            <strong style="color: var(--color-primary);">Lease Security:</strong> 4 renewal options (1 year each)<br>
+                            <strong style="color: var(--color-primary);">Potential:</strong> Income stream through 2030
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Location Highlights -->
+            <div style="background: var(--color-primary); color: white; padding: 2rem; border-radius: 8px; margin-top: 3rem;">
+                <h3 style="font-size: 1.5rem; color: var(--color-secondary); margin-bottom: 1.5rem; text-align: center;">Property Investment Highlights</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏛️</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Giralda Plaza Frontage</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">Direct access to pedestrian plaza with events, art installations, and exceptional foot traffic</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🍣</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Complementary Tenant Mix</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">Upscale Japanese dining + specialty café creates all-day traffic from breakfast through dinner</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏗️</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Turn-Key Operations</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">Fully built-out restaurants with kitchens, dining areas, and outdoor seating infrastructure</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">📍</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Prime Coral Gables Address</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">141 & 143 Giralda Avenue - Mediterranean architecture, steps from Miracle Mile</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">💰</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Immediate Cash Flow</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">100% occupied, $207,208 gross annual income, $123,495 NOI with built-in rent escalations</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚡</div>
+                        <div style="font-weight: bold; margin-bottom: 0.5rem;">Value-Add Opportunity</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">Three Fold lease expires Nov 2025 - reposition at $5-6/SF market rents for $66K+ NOI increase</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Financial Analysis -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Financial Analysis</h2>
+            <p class="section-subtitle">Complete Income & Expense Breakdown</p>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+                <!-- Rent Roll -->
+                <div>
+                    <h3 style="font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1.5rem; border-bottom: 3px solid var(--color-secondary); padding-bottom: 0.5rem;">Rent Roll</h3>
+                    
+                    <div style="background: white; padding: 1.5rem; border-radius: 8px; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                        <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 0.8rem; font-size: 1.1rem;">Tenant 1: Ikura, LLC dba Kae Sushi</div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.95rem;">
+                            <div style="color: var(--color-text-muted);">Square Footage:</div>
+                            <div style="font-weight: 600;">1,450 SF (33.3%)</div>
+                            
+                            <div style="color: var(--color-text-muted);">Base Rent:</div>
+                            <div style="font-weight: 600;">$5,174.37/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">CAM:</div>
+                            <div style="font-weight: 600;">$1,100.00/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">Tax (3.0%):</div>
+                            <div style="font-weight: 600;">$188.23/month</div>
+                            
+                            <div style="color: var(--color-text-muted); padding-top: 0.5rem; border-top: 1px solid #e0e0e0;">Total Rent:</div>
+                            <div style="font-weight: bold; color: var(--color-secondary); padding-top: 0.5rem; border-top: 1px solid #e0e0e0;">$6,462.60/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">Lease Expires:</div>
+                            <div style="font-weight: 600;">Oct 31, 2026</div>
+                            
+                            <div style="color: var(--color-text-muted);">Options:</div>
+                            <div style="font-weight: 600;">4 OR - 1yr each</div>
+                            
+                            <div style="color: var(--color-text-muted);">Next Increase:</div>
+                            <div style="font-weight: 600; color: var(--color-secondary);">Nov 2025 - 4%</div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: white; padding: 1.5rem; border-radius: 8px; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                        <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 0.8rem; font-size: 1.1rem;">Tenant 2: Three Fold Café (Restaurant)</div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.95rem;">
+                            <div style="color: var(--color-text-muted);">Square Footage:</div>
+                            <div style="font-weight: 600;">2,900 SF (66.7%)</div>
+                            
+                            <div style="color: var(--color-text-muted);">Base Rent:</div>
+                            <div style="font-weight: 600;">$9,000.00/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">CAM:</div>
+                            <div style="font-weight: 600;">$1,490.00/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">Tax:</div>
+                            <div style="font-weight: 600;">$314.70/month</div>
+                            
+                            <div style="color: var(--color-text-muted); padding-top: 0.5rem; border-top: 1px solid #e0e0e0;">Total Rent:</div>
+                            <div style="font-weight: bold; color: var(--color-secondary); padding-top: 0.5rem; border-top: 1px solid #e0e0e0;">$10,804.70/month</div>
+                            
+                            <div style="color: var(--color-text-muted);">Lease Expires:</div>
+                            <div style="font-weight: 600; color: #c0392b;">Nov 30, 2025</div>
+                            
+                            <div style="color: var(--color-text-muted);">Status:</div>
+                            <div style="font-weight: bold; color: #c0392b;">LEASE END</div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: var(--color-primary); color: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 1rem;">
+                            <div>Total Square Footage:</div>
+                            <div style="font-weight: bold;">4,350 SF</div>
+                            
+                            <div>Occupancy:</div>
+                            <div style="font-weight: bold;">100%</div>
+                            
+                            <div>Monthly Gross Income:</div>
+                            <div style="font-weight: bold; color: var(--color-secondary);">$17,267.30</div>
+                            
+                            <div style="font-size: 1.1rem; padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.3);">Annual Gross Income:</div>
+                            <div style="font-weight: bold; font-size: 1.3rem; color: var(--color-secondary); padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.3);">$207,208</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Operating Expenses -->
+                <div>
+                    <h3 style="font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1.5rem; border-bottom: 3px solid var(--color-secondary); padding-bottom: 0.5rem;">Operating Expenses</h3>
+                    
+                    <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <thead>
+                                <tr style="border-bottom: 2px solid var(--color-secondary);">
+                                    <th style="text-align: left; padding: 0.8rem 0; color: var(--color-primary);">Expense Item</th>
+                                    <th style="text-align: right; padding: 0.8rem 0; color: var(--color-primary);">Monthly</th>
+                                    <th style="text-align: right; padding: 0.8rem 0; color: var(--color-primary);">Annual</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-bottom: 1px solid #e0e0e0;">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">Federal Income Tax (21%)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$1,608</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$19,300</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e0e0e0;">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">Florida Income Tax (3%)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$216</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$2,593</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e0e0e0;">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">Gross Sales Tax - Dept Revenue (3%)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$490</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$5,880</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e0e0e0;">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">Real Estate Tax (Nov 2024 value)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$3,353</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$40,240</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e0e0e0;">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">Insurance (Shield Strategic w/ Flood)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$1,058</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$12,700</td>
+                                </tr>
+                                <tr style="border-bottom: 2px solid var(--color-secondary);">
+                                    <td style="padding: 0.8rem 0; color: var(--color-text-muted);">General Expenses (Repairs & Maint.)</td>
+                                    <td style="text-align: right; padding: 0.8rem 0;">$250</td>
+                                    <td style="text-align: right; padding: 0.8rem 0; font-weight: 600;">$3,000</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 1rem 0; font-weight: bold; color: var(--color-primary); font-size: 1.1rem;">Total Operating Expenses</td>
+                                    <td style="text-align: right; padding: 1rem 0; font-weight: bold; color: var(--color-secondary); font-size: 1.1rem;">$6,975</td>
+                                    <td style="text-align: right; padding: 1rem 0; font-weight: bold; color: var(--color-secondary); font-size: 1.1rem;">$83,713</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div style="background: var(--color-primary); color: white; padding: 2rem; border-radius: 8px; margin-top: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <div style="font-size: 1rem; margin-bottom: 1rem;">Net Operating Income (NOI)</div>
+                        <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 0.5rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                            <div>Annual Gross Income:</div>
+                            <div style="font-weight: bold;">$207,208</div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                            <div>Annual Operating Expenses:</div>
+                            <div style="font-weight: bold;">($83,713)</div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; font-size: 1.3rem; font-weight: bold;">
+                            <div>Net Operating Income:</div>
+                            <div style="color: var(--color-secondary);">$123,495</div>
+                        </div>
+                        
+                        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 0.8rem;">
+                                <div>Purchase Price:</div>
+                                <div style="font-weight: bold;">$4,000,000</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 0.8rem;">
+                                <div>Price per SF:</div>
+                                <div style="font-weight: bold;">$919.54</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; font-size: 1.2rem; font-weight: bold;">
+                                <div>Capitalization Rate:</div>
+                                <div style="color: var(--color-secondary);">3.09%</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: rgba(192, 57, 43, 0.1); border-left: 4px solid #c0392b; padding: 1rem; margin-top: 1.5rem; border-radius: 4px;">
+                        <div style="font-weight: bold; color: #c0392b; margin-bottom: 0.5rem;">⚠ Immediate Opportunity</div>
+                        <div style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6;">Three Fold Café lease expires Nov 30, 2025 — reposition at higher market rents or explore alternative use. Kae Sushi has 4% rent increase Nov 2025 with renewal options through 2026.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Thesis -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Six Pillars of Value Creation</h2>
+            
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">◆</div>
+                    <div class="pillar-title">Scarcity</div>
+                    <div class="pillar-text">Last available Giralda Avenue frontage. No comparable inventory expected for 5+ years.</div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">⏱</div>
+                    <div class="pillar-title">Timing</div>
+                    <div class="pillar-text">Acquire 12-18 months before adjacent projects deliver. Early positioning captures value appreciation.</div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">⚙</div>
+                    <div class="pillar-title">Flexibility</div>
+                    <div class="pillar-text">Multiple exit strategies: hold for income, value-add repositioning, or ground-up redevelopment.</div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">📈</div>
+                    <div class="pillar-title">Appreciation</div>
+                    <div class="pillar-text">18 active projects totaling $500M+ investment within 0.5 miles.</div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">💰</div>
+                    <div class="pillar-title">Rent Growth</div>
+                    <div class="pillar-text">Miami retail asking rents +6% YoY. Coral Gables premium retail $50-80/SF.</div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">🎯</div>
+                    <div class="pillar-title">Cap Rate Compression</div>
+                    <div class="pillar-text">Coral Gables retail cap rates compressed from 5.9% to 5.4% YoY.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value-Add Opportunity -->
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <h2 class="section-title" style="text-align: center;">Immediate Value-Add Opportunity</h2>
+                
+                <div style="background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%); color: white; padding: 3rem; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <div style="font-size: 1.8rem; font-weight: bold; margin-bottom: 1rem; text-align: center;">Three Fold Café Lease Expires November 30, 2025</div>
+                    <div style="font-size: 1.2rem; text-align: center; opacity: 0.95;">2,900 SF Available for Repositioning in 14 Months</div>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; margin-top: 3rem;">
+                    <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                        <div style="font-size: 2.5rem; color: var(--color-secondary); font-weight: bold; margin-bottom: 0.5rem;">$3.10/SF</div>
+                        <div style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1rem;">Current Monthly Rent</div>
+                        <div style="font-size: 1.2rem; font-weight: bold; color: var(--color-primary);">$9,000/month</div>
+                    </div>
+                    
+                    <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                        <div style="font-size: 2.5rem; color: var(--color-secondary); font-weight: bold; margin-bottom: 0.5rem;">$5.00/SF</div>
+                        <div style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1rem;">Market Rent (Conservative)</div>
+                        <div style="font-size: 1.2rem; font-weight: bold; color: var(--color-primary);">$14,500/month</div>
+                    </div>
+                    
+                    <div style="background: var(--color-primary); padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: center;">
+                        <div style="font-size: 2.5rem; color: var(--color-secondary); font-weight: bold; margin-bottom: 0.5rem;">+$66K</div>
+                        <div style="color: white; font-size: 0.95rem; margin-bottom: 1rem;">Annual NOI Increase</div>
+                        <div style="font-size: 1.2rem; font-weight: bold; color: var(--color-secondary);">New NOI: $189,495</div>
+                    </div>
+                </div>
+                
+                <div style="background: rgba(191, 154, 74, 0.1); border: 2px solid var(--color-secondary); padding: 2rem; border-radius: 8px; margin-top: 3rem;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: var(--color-primary); margin-bottom: 1rem; text-align: center;">Value Creation at Market Cap Rates</div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; text-align: center;">
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem;">At 5.0% Cap</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--color-secondary);">$3.79M</div>
+                            <div style="font-size: 0.9rem; color: var(--color-text-muted);">vs. $2.47M current</div>
+                        </div>
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem;">At 4.0% Cap</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--color-secondary);">$4.74M</div>
+                            <div style="font-size: 0.9rem; color: var(--color-text-muted);">vs. $3.09M current</div>
+                        </div>
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem;">At 3.5% Cap</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--color-secondary);">$5.41M</div>
+                            <div style="font-size: 0.9rem; color: var(--color-text-muted);">+35% value increase</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 2rem; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                    <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 1rem; font-size: 1.1rem;">Strategic Options:</div>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="position: relative; padding-left: 2rem; margin-bottom: 0.8rem; color: var(--color-text-muted); line-height: 1.6;">
+                            <span style="position: absolute; left: 0; color: var(--color-secondary); font-weight: bold;">→</span>
+                            <strong>Reposition to market:</strong> Lease at $5.00-6.00/SF to premium restaurant/retail tenant
+                        </li>
+                        <li style="position: relative; padding-left: 2rem; margin-bottom: 0.8rem; color: var(--color-text-muted); line-height: 1.6;">
+                            <span style="position: absolute; left: 0; color: var(--color-secondary); font-weight: bold;">→</span>
+                            <strong>Combine spaces:</strong> Create 4,350 SF flagship for national tenant ($6-8/SF achievable)
+                        </li>
+                        <li style="position: relative; padding-left: 2rem; margin-bottom: 0.8rem; color: var(--color-text-muted); line-height: 1.6;">
+                            <span style="position: absolute; left: 0; color: var(--color-secondary); font-weight: bold;">→</span>
+                            <strong>Owner-user opportunity:</strong> Occupy 2,900 SF for own business while collecting $77,551 annually from Kae Sushi
+                        </li>
+                        <li style="position: relative; padding-left: 2rem; color: var(--color-text-muted); line-height: 1.6;">
+                            <span style="position: absolute; left: 0; color: var(--color-secondary); font-weight: bold;">→</span>
+                            <strong>Redevelopment:</strong> Explore vertical mixed-use with Mediterranean design bonuses
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Income Potential Analysis -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Maximum Income Potential Analysis</h2>
+            <p class="section-subtitle" style="text-align: center;">Property Performance at Market Base Rental Rate: $60/SF</p>
+            
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <!-- Current vs Potential Comparison -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3rem;">
+                    <div style="background: white; padding: 2.5rem; border-radius: 12px; border-top: 4px solid #5A6C7D; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h3 style="font-size: 1.5rem; color: var(--color-text-primary); margin-bottom: 1.5rem; text-align: center;">Current Income</h3>
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div style="font-size: 3rem; font-weight: bold; color: #5A6C7D; margin-bottom: 0.5rem;">$207,208</div>
+                            <div style="color: var(--color-text-muted); font-size: 1.1rem;">Annual Gross Income</div>
+                        </div>
+                        <div style="border-top: 2px solid #e0e0e0; padding-top: 1.5rem;">
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem;">
+                                <div style="color: var(--color-text-muted);">Monthly Income:</div>
+                                <div style="font-weight: bold; color: var(--color-text-primary);">$17,267</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem;">
+                                <div style="color: var(--color-text-muted);">Per SF Annually:</div>
+                                <div style="font-weight: bold; color: var(--color-text-primary);">$47.64</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem;">
+                                <div style="color: var(--color-text-muted);">Average Base Rate:</div>
+                                <div style="font-weight: bold; color: var(--color-text-primary);">$3.26/SF/month</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: linear-gradient(135deg, #004D9F 0%, #0A2240 100%); padding: 2.5rem; border-radius: 12px; border-top: 4px solid #FFFFFF; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 1.5rem; color: #FFFFFF; margin-bottom: 1.5rem; text-align: center;">Market Rate Potential</h3>
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div style="font-size: 3rem; font-weight: bold; color: #FFFFFF; margin-bottom: 0.5rem;">$300,842</div>
+                            <div style="color: #E0E0E0; font-size: 1.1rem;">Annual Gross Income</div>
+                        </div>
+                        <div style="border-top: 2px solid rgba(255,255,255,0.3); padding-top: 1.5rem;">
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem; color: white;">
+                                <div style="opacity: 0.9;">Monthly Income:</div>
+                                <div style="font-weight: bold;">$25,070</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem; color: white;">
+                                <div style="opacity: 0.9;">Per SF Annually:</div>
+                                <div style="font-weight: bold;">$69.16</div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; color: white;">
+                                <div style="opacity: 0.9;">Target Base Rate:</div>
+                                <div style="font-weight: bold;">$5.00/SF/month</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Income Increase Banner -->
+                <div style="background: linear-gradient(135deg, #27ae60 0%, #229954 100%); color: white; padding: 2.5rem; border-radius: 12px; text-align: center; margin-bottom: 3rem; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <div style="font-size: 1.3rem; margin-bottom: 1rem; opacity: 0.95;">Annual Gross Income Increase</div>
+                    <div style="font-size: 4rem; font-weight: bold; margin-bottom: 0.5rem;">+$93,634</div>
+                    <div style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1.5rem;">+45.2% Increase</div>
+                    <div style="font-size: 1rem; opacity: 0.9; max-width: 700px; margin: 0 auto;">By repositioning both spaces at conservative $60/SF base rent (market standard for premium Coral Gables retail)</div>
+                </div>
+
+                <!-- Detailed Tenant Breakdown -->
+                <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 3px solid var(--color-secondary);">
+                    Tenant-by-Tenant Market Rate Analysis
+                </h3>
+                
+                <div style="overflow-x: auto; margin-bottom: 2rem;">
+                    <table style="width: 100%; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: #0A2240; color: white;">
+                                <th style="padding: 1rem; text-align: left; font-weight: bold;">Tenant</th>
+                                <th style="padding: 1rem; text-align: center;">SF</th>
+                                <th style="padding: 1rem; text-align: center;">Base Rate</th>
+                                <th style="padding: 1rem; text-align: center;">CAM/SF</th>
+                                <th style="padding: 1rem; text-align: center;">Tax/SF</th>
+                                <th style="padding: 1rem; text-align: center;">Total/SF</th>
+                                <th style="padding: 1rem; text-align: center;">Monthly Rent</th>
+                                <th style="padding: 1rem; text-align: center;">Annual Rent</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                                <td style="padding: 1rem; font-weight: bold;">KAE Sushi</td>
+                                <td style="padding: 1rem; text-align: center;">1,450</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #004D9F;">$60.00</td>
+                                <td style="padding: 1rem; text-align: center;">$9.10</td>
+                                <td style="padding: 1rem; text-align: center;">$2.07</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold;">$71.18</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #27ae60;">$8,600.50</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #27ae60;">$103,206</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                                <td style="padding: 1rem; font-weight: bold;">Three Fold Café</td>
+                                <td style="padding: 1rem; text-align: center;">2,900</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #004D9F;">$60.00</td>
+                                <td style="padding: 1rem; text-align: center;">$6.17</td>
+                                <td style="padding: 1rem; text-align: center;">$1.98</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold;">$68.15</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #27ae60;">$16,469.70</td>
+                                <td style="padding: 1rem; text-align: center; font-weight: bold; color: #27ae60;">$197,636</td>
+                            </tr>
+                            <tr style="background: rgba(0, 77, 159, 0.05); font-weight: bold;">
+                                <td style="padding: 1.2rem; font-weight: bold; font-size: 1.1rem;">TOTAL</td>
+                                <td style="padding: 1.2rem; text-align: center; font-weight: bold;">4,350</td>
+                                <td style="padding: 1.2rem; text-align: center; font-weight: bold; color: #004D9F;">$60.00</td>
+                                <td style="padding: 1.2rem; text-align: center;">-</td>
+                                <td style="padding: 1.2rem; text-align: center;">-</td>
+                                <td style="padding: 1.2rem; text-align: center; font-weight: bold;">$69.16 avg</td>
+                                <td style="padding: 1.2rem; text-align: center; font-weight: bold; color: #27ae60; font-size: 1.1rem;">$25,070.20</td>
+                                <td style="padding: 1.2rem; text-align: center; font-weight: bold; color: #27ae60; font-size: 1.1rem;">$300,842</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Updated NOI Calculation -->
+                <div style="background: #0A2240; color: white; padding: 2.5rem; border-radius: 12px; margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.5rem; color: #FFFFFF; margin-bottom: 2rem; text-align: center;">Projected Net Operating Income at Market Rates</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+                        <div>
+                            <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                                <div style="opacity: 0.9; margin-bottom: 0.5rem;">Annual Gross Income (Market Rate):</div>
+                                <div style="font-size: 1.8rem; font-weight: bold;">$300,842</div>
+                            </div>
+                            <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                                <div style="opacity: 0.9; margin-bottom: 0.5rem;">Annual Operating Expenses:</div>
+                                <div style="font-size: 1.8rem; font-weight: bold;">($83,713)</div>
+                            </div>
+                            <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 8px; text-align: center;">
+                                <div style="opacity: 0.9; margin-bottom: 0.5rem; font-size: 0.9rem;">Net Operating Income:</div>
+                                <div style="font-size: 2.5rem; font-weight: bold; color: #FFFFFF;">$217,129</div>
+                                <div style="font-size: 1rem; opacity: 0.8; margin-top: 0.5rem;">$49.91/SF annually</div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div style="background: rgba(39, 174, 96, 0.2); padding: 2rem; border-radius: 8px; border: 2px solid #27ae60;">
+                                <div style="font-size: 1.2rem; margin-bottom: 1rem; opacity: 0.95; text-align: center;">NOI Increase from Current</div>
+                                <div style="font-size: 3rem; font-weight: bold; text-align: center; color: #FFFFFF; margin-bottom: 1rem;">+$93,634</div>
+                                <div style="font-size: 1.3rem; font-weight: bold; text-align: center; margin-bottom: 1.5rem;">+75.8% NOI Growth</div>
+                                
+                                <div style="border-top: 2px solid rgba(255,255,255,0.3); padding-top: 1.5rem; margin-top: 1.5rem;">
+                                    <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 0.8rem;">
+                                        <div style="opacity: 0.9;">Current NOI:</div>
+                                        <div style="font-weight: bold;">$123,495</div>
+                                    </div>
+                                    <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 0.8rem;">
+                                        <div style="opacity: 0.9;">Market Rate NOI:</div>
+                                        <div style="font-weight: bold;">$217,129</div>
+                                    </div>
+                                    <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; padding-top: 0.8rem; border-top: 1px solid rgba(255,255,255,0.3);">
+                                        <div style="opacity: 0.9;">Monthly Increase:</div>
+                                        <div style="font-weight: bold;">+$7,803</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Investment Impact -->
+                <div style="background: rgba(0, 77, 159, 0.05); border: 2px solid var(--color-secondary); padding: 2rem; border-radius: 8px;">
+                    <h3 style="font-size: 1.3rem; color: var(--color-primary); margin-bottom: 1.5rem; text-align: center;">Property Value at Market NOI</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem; font-size: 0.9rem;">At 6.0% Cap</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: var(--color-secondary);">$3.62M</div>
+                            <div style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.3rem;">-9.5% below ask</div>
+                        </div>
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem; font-size: 0.9rem;">At 5.0% Cap</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: var(--color-secondary);">$4.34M</div>
+                            <div style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.3rem;">+8.5% above ask</div>
+                        </div>
+                        <div style="background: white; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem; font-size: 0.9rem;">At 4.0% Cap</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: #27ae60;">$5.43M</div>
+                            <div style="font-size: 0.85rem; color: #27ae60; margin-top: 0.3rem; font-weight: bold;">+35.7% value creation</div>
+                        </div>
+                        <div>
+                            <div style="color: var(--color-text-muted); margin-bottom: 0.5rem; font-size: 0.9rem;">At 3.5% Cap</div>
+                            <div style="font-size: 2rem; font-weight: bold; color: var(--color-secondary);">$6.20M</div>
+                            <div style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.3rem;">+55.0% above ask</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Steps -->
+                <div style="margin-top: 2rem; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                    <div style="font-weight: bold; color: var(--color-primary); margin-bottom: 1rem; font-size: 1.1rem;">🎯 Value Creation Strategy:</div>
+                    <ol style="margin-left: 1.5rem; line-height: 2; color: var(--color-text-muted);">
+                        <li><strong style="color: var(--color-primary);">November 2025:</strong> Three Fold Café lease expires - reposition at $60/SF base rent (+$66K annual income)</li>
+                        <li><strong style="color: var(--color-primary);">November 2025:</strong> KAE Sushi 4% rent increase kicks in (+$3,102 annual income)</li>
+                        <li><strong style="color: var(--color-primary);">October 2026:</strong> KAE Sushi lease expires - option to renew or reposition at market</li>
+                        <li><strong style="color: var(--color-primary);">Full Stabilization:</strong> Both spaces at $60/SF = $217K NOI, supporting $4.3M-6.2M valuation</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Data Charts -->
+    <section id="market" class="section">
+        <div class="container">
+            <h2 class="section-title">Cap Rate Sensitivity Analysis</h2>
+            <p class="section-subtitle">How Property Value Changes with Market Cap Rate Compression (Based on Current & Projected NOI)</p>
+            
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <canvas id="capRateChart"></canvas>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 80px;">Retail Market Comparison: Asking Rent Per SF</h2>
+            <p class="section-subtitle">Miami-Dade Retail Commands Premium to National Average</p>
+            
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <canvas id="rentChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Summary -->
+    <section class="section section-dark">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">The Convergence of Capital, Scarcity, and Timing</h2>
+            
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--color-secondary); font-size: 1.5rem; margin-bottom: 1rem;">Macroeconomic Tailwinds</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">Florida's no-income-tax advantage continues driving migration from high-tax states. International capital inflows, particularly from Latin America, view Miami-Dade as safe-haven real estate. Population growth ensuring sustained tenant demand across all property types.</p>
+                </div>
+                
+                <div style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--color-secondary); font-size: 1.5rem; margin-bottom: 1rem;">Micro-Market Supremacy</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">Coral Gables has established itself as the highest-quality retail submarket in South Florida. Mediterranean architecture protections ensure limited supply. 18 active development projects totaling $500M+ investment validate institutional confidence.</p>
+                </div>
+                
+                <div style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--color-secondary); font-size: 1.5rem; margin-bottom: 1rem;">Irreplaceable Asset Class</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">Cannot manufacture Giralda Avenue frontage. Zero comparable inventory expected for 5+ years. Adjacent Coral Gables Square adds 1,050 residential units directly to trade area.</p>
+                </div>
+                
+                <div style="background: rgba(191, 154, 74, 0.1); border-left: 4px solid var(--color-secondary); padding: 2rem; border-radius: 8px; margin-top: 3rem;">
+                    <p style="font-size: 1.4rem; font-weight: bold; text-align: center; line-height: 1.6;">This property offers defensive downside protection with asymmetric upside — the hallmark of generational wealth creation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h1 class="cta-headline">ACT NOW</h1>
+            <p class="cta-message">Submit a Pre-Emptive Offer Before Adjacent Projects Deliver</p>
+            <p class="cta-urgency">Properties on Giralda Avenue trade off-market at premium valuations.<br>Early movers secure exclusivity and avoid bidding wars.</p>
+            
+            <div class="contact-box">
+                <div class="contact-logo">
+                    <svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg" style="height: 60px; width: auto;">
+                        <!-- CB Logo Mark -->
+                        <rect x="50" y="10" width="60" height="60" fill="#004D9F" rx="4"/>
+                        <text x="80" y="52" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">CB</text>
+                        <!-- Coldwell Banker Text -->
+                        <text x="125" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0A2240">COLDWELL BANKER</text>
+                        <text x="125" y="58" font-family="Arial, sans-serif" font-size="11" fill="#004D9F" letter-spacing="3">REALTY</text>
+                    </svg>
+                </div>
+                <div class="contact-name">Manuel F. Flores</div>
+                <div class="contact-title">Licensed Real Estate Professional | Luxury Commercial Specialist</div>
+                <div class="contact-details">
+                    Direct: (305) 283-9840<br>
+                    Email: manuel.flores@cbrealty.com
+                    <strong>Serving South Florida's Premier Commercial Real Estate Market</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sources -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Sources</h2>
+            
+            <div class="sources-grid">
+                <ul class="source-list">
+                    <li>Cushman & Wakefield Miami MarketBeat Q2 2025 – Retail Vacancy and Asking Rent Data</li>
+                    <li>Coral Gables Gazette – "18 Development Projects Under City Review," May 2025</li>
+                    <li>Coral Gables Gazette – "Sears Site Hits Market with Approved Plans," May 2025</li>
+                    <li>MMG Equity Partners – South Florida Retail Real Estate Report Q4 2023</li>
+                    <li>Miami Association of Realtors – "South Florida Commercial Real Estate Sales Volume Rose 36%," February 2025</li>
+                    <li>Newmark Miami Market Reports – Office and Industrial Q3 2025</li>
+                </ul>
+                
+                <ul class="source-list">
+                    <li>Florida YIMBY – MG Developer Projects: The Village, The George, Biltmore Square</li>
+                    <li>The Real Deal – "Developers Launch Sales for Coral Gables Wellness Condos," February 2025</li>
+                    <li>Coral Gables Museum – "Miracle Mile: The Evolution of a Street," June 2025</li>
+                    <li>Cooper Robertson – Miracle Mile Streetscape Project Documentation</li>
+                    <li>Haute Residence – MG Developer Sales and Development Updates, 2025</li>
+                    <li>Brevitas – "Miami Commercial Real Estate Market: Trends, Opportunities, and Risks," March 2025</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg" style="height: 50px; width: auto; display: inline-block;">
+                <!-- CB Logo Mark -->
+                <rect x="50" y="10" width="60" height="60" fill="#004D9F" rx="4"/>
+                <text x="80" y="52" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">CB</text>
+                <!-- Coldwell Banker Text -->
+                <text x="125" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">COLDWELL BANKER</text>
+                <text x="125" y="58" font-family="Arial, sans-serif" font-size="11" fill="white" letter-spacing="3">REALTY</text>
+            </svg>
+        </div>
+        <div class="footer-text">Manuel F. Flores | Licensed Real Estate Professional</div>
+        <div class="footer-text">(305) 283-9840 | manuel.flores@cbrealty.com</div>
+        <div class="footer-disclaimer">
+            This marketing material is provided for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities or property. 
+            All information contained herein has been obtained from sources believed to be reliable; however, no representation or warranty is made as to the accuracy thereof. 
+            Prospective investors should conduct their own investigation and analysis. © 2025 Coldwell Banker Real Estate LLC. All Rights Reserved. 
+            Coldwell Banker and the Coldwell Banker Logo are registered service marks licensed to Coldwell Banker Real Estate LLC. 
+            Each office is independently owned and operated.
+        </div>
+    </footer>
+
+    <!-- Charts JavaScript -->
+    <script>
+        // Cap Rate Sensitivity Chart
+        const capRateCtx = document.getElementById('capRateChart').getContext('2d');
+        new Chart(capRateCtx, {
+            type: 'bar',
+            data: {
+                labels: ['3.0% Cap', '4.0% Cap', '5.0% Cap', '6.0% Cap'],
+                datasets: [
+                    {
+                        label: 'Current NOI ($123,495)',
+                        data: [4.12, 3.09, 2.47, 2.06],
+                        backgroundColor: 'rgba(0, 77, 159, 0.8)',
+                        borderColor: 'rgba(0, 77, 159, 1)',
+                        borderWidth: 1
+                    },
+                    {
+                        label: '10% NOI Growth ($135,845)',
+                        data: [4.53, 3.40, 2.72, 2.26],
+                        backgroundColor: 'rgba(10, 34, 64, 0.8)',
+                        borderColor: 'rgba(10, 34, 64, 1)',
+                        borderWidth: 1
+                    },
+                    {
+                        label: '20% NOI Growth ($148,194)',
+                        data: [4.94, 3.70, 2.96, 2.47],
+                        backgroundColor: 'rgba(90, 108, 125, 0.8)',
+                        borderColor: 'rgba(90, 108, 125, 1)',
+                        borderWidth: 1
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: { size: 14 },
+                            padding: 20
+                        }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Current Asking Price: $4.0M | Current Cap Rate: 3.09%',
+                        font: { size: 16, weight: 'bold' },
+                        padding: { bottom: 20 }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 5.5,
+                        title: {
+                            display: true,
+                            text: 'Implied Property Value ($M)',
+                            font: { size: 14, weight: 'bold' }
+                        },
+                        ticks: {
+                            callback: function(value) {
+                                return '$' + value.toFixed(1) + 'M';
+                            }
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Target Capitalization Rate',
+                            font: { size: 14, weight: 'bold' }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Retail Rent Comparison Chart
+        const rentCtx = document.getElementById('rentChart').getContext('2d');
+        new Chart(rentCtx, {
+            type: 'bar',
+            data: {
+                labels: ['U.S. Average', 'Miami-Dade', 'Coral Gables'],
+                datasets: [{
+                    label: 'Annual Asking Rent ($/SF)',
+                    data: [40, 44.66, 58],
+                    backgroundColor: [
+                        'rgba(90, 108, 125, 0.8)',
+                        'rgba(10, 34, 64, 0.8)',
+                        'rgba(0, 77, 159, 0.8)'
+                    ],
+                    borderColor: [
+                        'rgba(90, 108, 125, 1)',
+                        'rgba(10, 34, 64, 1)',
+                        'rgba(0, 77, 159, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 70,
+                        title: {
+                            display: true,
+                            text: 'Annual Rent per Square Foot ($)',
+                            font: { size: 14, weight: 'bold' }
+                        },
+                        ticks: {
+                            callback: function(value) {
+                                return '$' + value;
+                            }
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Market',
+                            font: { size: 14, weight: 'bold' }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

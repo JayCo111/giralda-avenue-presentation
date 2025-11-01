@@ -1,0 +1,118 @@
+═══════════════════════════════════════════════════════════════════
+  GIRALDA AVENUE INVESTMENT PRESENTATION - DEPLOYMENT GUIDE
+═══════════════════════════════════════════════════════════════════
+
+📦 WHAT YOU HAVE:
+- Complete website package ready to deploy
+- All images included
+- No coding required
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 OPTION 1: NETLIFY DROP (EASIEST - 2 MINUTES)
+═══════════════════════════════════════════════════════════════════
+
+✓ FREE forever
+✓ No account needed to start
+✓ Instant deployment
+✓ Custom domain available
+✓ HTTPS included
+
+STEPS:
+1. Go to: https://app.netlify.com/drop
+2. Drag the "giralda-presentation" folder onto the page
+   (or drag the giralda-presentation.zip file)
+3. Wait 30 seconds
+4. Your site is LIVE! You'll get a URL like: 
+   https://random-name-12345.netlify.app
+
+TO GET A CUSTOM DOMAIN (optional):
+- Click "Site settings" → "Domain management"
+- Add your custom domain (e.g., giraldainvestment.com)
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 OPTION 2: GITHUB PAGES (FREE, EASY)
+═══════════════════════════════════════════════════════════════════
+
+✓ FREE forever
+✓ Professional (GitHub.com hosting)
+✓ Custom domain available
+
+STEPS:
+1. Create GitHub account: https://github.com
+2. Create new repository (click + icon → New repository)
+3. Name it: giralda-presentation
+4. Check "Public"
+5. Click "Create repository"
+6. Upload all files from giralda-presentation folder
+7. Go to Settings → Pages
+8. Under "Source" select "main" branch
+9. Click Save
+10. Your site will be at: https://yourusername.github.io/giralda-presentation
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 OPTION 3: VERCEL (FREE, PROFESSIONAL)
+═══════════════════════════════════════════════════════════════════
+
+✓ FREE forever for personal projects
+✓ Very fast hosting
+✓ Custom domain available
+
+STEPS:
+1. Go to: https://vercel.com
+2. Sign up with GitHub, Google, or email
+3. Click "Add New" → "Project"
+4. Drag the giralda-presentation folder
+5. Click "Deploy"
+6. Done! Your URL: https://giralda-presentation.vercel.app
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 OPTION 4: TRADITIONAL WEB HOSTING
+═══════════════════════════════════════════════════════════════════
+
+If you already have a web hosting account (GoDaddy, Bluehost, etc.):
+
+STEPS:
+1. Unzip giralda-presentation.zip
+2. Upload all files via FTP or cPanel File Manager
+3. Upload to your domain's public_html folder
+4. Access at: https://yourdomain.com
+
+═══════════════════════════════════════════════════════════════════
+
+📱 RECOMMENDED: OPTION 1 (NETLIFY DROP)
+═══════════════════════════════════════════════════════════════════
+
+Why? 
+- Takes 2 minutes
+- No account needed initially
+- Professional URL
+- Free SSL certificate
+- Can add custom domain later
+- Easy to update (just drag new folder)
+
+═══════════════════════════════════════════════════════════════════
+
+💡 TIPS:
+═══════════════════════════════════════════════════════════════════
+
+1. Share the URL with potential investors immediately
+2. Works on all devices (desktop, tablet, mobile)
+3. No page breaks - smooth scrolling experience
+4. All photos load properly
+5. Professional Coldwell Banker branding throughout
+
+═══════════════════════════════════════════════════════════════════
+
+📞 PROPERTY CONTACT:
+═══════════════════════════════════════════════════════════════════
+
+Manuel F. Flores
+Coldwell Banker Realty
+Direct: (305) 283-9840
+Email: manuel.flores@cbrealty.com
+
+═══════════════════════════════════════════════════════════════════
